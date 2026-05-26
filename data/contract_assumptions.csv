@@ -1,0 +1,16 @@
+brand,payer_channel,rebate_rate,admin_fee_rate,chargeback_rate,effective_start_date,effective_end_date
+Dovato,Commercial,0.18,0.018,0.03,2022-01-01,2026-12-31
+Dovato,Medicaid,0.47,0.014,0.01,2022-01-01,2026-12-31
+Dovato,Medicare,0.22,0.016,0.02,2022-01-01,2026-12-31
+Dovato,Specialty Pharmacy,0.14,0.021,0.04,2022-01-01,2026-12-31
+Dovato,Institution,0.09,0.015,0.11,2022-01-01,2026-12-31
+Cabenuva,Commercial,0.19999999999999998,0.018,0.03,2022-01-01,2026-12-31
+Cabenuva,Medicaid,0.49,0.014,0.01,2022-01-01,2026-12-31
+Cabenuva,Medicare,0.24,0.016,0.02,2022-01-01,2026-12-31
+Cabenuva,Specialty Pharmacy,0.16,0.021,0.04,2022-01-01,2026-12-31
+Cabenuva,Institution,0.11,0.015,0.11,2022-01-01,2026-12-31
+Juluca,Commercial,0.18,0.018,0.03,2022-01-01,2026-12-31
+Juluca,Medicaid,0.47,0.014,0.01,2022-01-01,2026-12-31
+Juluca,Medicare,0.22,0.016,0.02,2022-01-01,2026-12-31
+Juluca,Specialty Pharmacy,0.14,0.021,0.04,2022-01-01,2026-12-31
+Juluca,Institution,0.09,0.015,0.11,2022-01-01,2026-12-31
